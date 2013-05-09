@@ -5,6 +5,7 @@
 * Roadmap
 
 ### Himins is a work of interactive fiction (loosely) inspired by H.G. Wells' _First Men In The Moon_
+* The Inspiration
 * Environment
 * Cast of Characters
 * Story Lines
