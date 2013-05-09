@@ -6,8 +6,13 @@
 * As a developer I want to log all user communications so that I can debug problems
 * As an NPC I want to respond to a user's queries so that I can obey
 * As a game I want to respond to a user's commands to that I can inform
+
 ### User Service
+
 ### Auth Service
+
 ### Game Service
+
 ### Scrn Service
+
 ### Char Service
