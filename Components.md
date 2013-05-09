@@ -8,8 +8,17 @@
 * As a game I want to respond to a user's commands to that I can inform
 
 ### User Service
+* As a user I want all my settings, history, and PII saved so that I can save my place in the game
+* As a developer I want to run reports on user data so that I can debug problems
+* As an NPC I want to access user details so that I can personalize my responses
+* As a game I want to track where the user is and what the user is doing in the game so that I can activate parts of the game
 
 ### Auth Service
+* As a user I want to create a login and identity so that I can play the game
+* As a user I want a way to reset my password and retrive my user name just incase I forget
+* As a user I want to log in and out of the game so I can protect my game identity
+* As a developer I want to make user I can write secure code so that hackers are discouraged
+* As a game I want to show the right info the the right user so that everyone has a good time
 
 ### Game Service
 
