@@ -1,6 +1,6 @@
 ### Himins is a modern MUD framework written with Node.js and MongoDB
 * [Tech Stack](Tech Stack)
-* Components
+* [Components](Components)
 * Coding Standards
 * Roadmap
 
