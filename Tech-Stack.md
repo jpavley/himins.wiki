@@ -1,8 +1,10 @@
-### Server
-* Node.js
+### Languages and Tools
+* [JavaScript](http://en.wikipedia.org/wiki/JavaScript)
+* [JSON](http://www.json.org/)
+* [JSLint](http://www.jslint.com/)
 
-### Database
-* MongoDB
+### Server
+* [Node.js](http://nodejs.org/)
 
 ### Client
 * Almost any terminal emulation software
