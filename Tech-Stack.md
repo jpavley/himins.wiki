@@ -5,5 +5,8 @@
 * MongoDB
 
 ### Client
-* Almost terminal emulation software
+* Almost any terminal emulation software
 
+### Dependencies
+* [Underscore.js](http://underscorejs.org/)
+* [Linewrap](https://github.com/halfninety/linewrap)
