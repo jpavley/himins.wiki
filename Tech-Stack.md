@@ -7,7 +7,7 @@
 * [Node.js](http://nodejs.org/)
 
 ### Client
-* Almost any terminal emulation software
+* [Telnet](http://www.telnet.org/)
 
 ### Dependencies
 * [Underscore.js](http://underscorejs.org/)
