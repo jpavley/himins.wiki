@@ -5,4 +5,4 @@
 * cd to him ins directory and run `npm install`
 * Install Grunt: `npm install -g grunt-cli`
 * Install JSHint:
-* Install Mocha:
+* Install Mocha: `npm install -g mocha`
