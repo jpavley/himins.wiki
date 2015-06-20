@@ -8,4 +8,4 @@
 * Install JSHint: `npm install -g jshint`
 * Install Mocha: `npm install -g mocha`
 * Install Bunyan: `npm install -g bunyan`
-* Install JSDocs: `npm install -g jsdocs`
+* Install JSDocs: `npm install -g jsdoc`
