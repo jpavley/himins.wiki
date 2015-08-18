@@ -4,6 +4,7 @@
 * Start the Himins sever in a Terminal window
   * `node himins_app.js` (from inside the himins directory)
 * Start a telnet client in Terminal window
-  * `telnet 127.0.0.1 99` (if you are running locally)
+  * `sudo telnet 127.0.0.1 23` (if you are running locally)
+     * Sudo is generally needed for a port below 1024
 * Login in with an admin account
   * TBD
